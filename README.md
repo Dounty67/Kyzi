@@ -29,7 +29,7 @@ Abra **Menu → Histórico de vídeos** e clique em um vídeo para retomar. A re
 
 <img src="midia/comparativo-navegadores.png" width="100%" alt="Teste rápido de Kyzi, Brave, Chrome, Firefox, Lys, Opera GX, Opera One e Vivaldi no Windows 11. O gráfico mostra RAM privada, CPU, GPU e tempo de carga local. Chrome ficou sem medição válida.">
 
-Mesma página local com uma aba declarada, 6 segundos de repouso e 20 segundos de WebGL. O gráfico mostra as médias de recursos durante o WebGL. Os perfis estavam em uso e a área útil variou. Os resultados são descritivos, com uma rodada válida por navegador e sem ranking.
+Mesma página local com uma aba declarada, 6 segundos de repouso e 20 segundos de WebGL. O gráfico mostra as médias de recursos durante o WebGL. Os perfis estavam em uso e a área útil variou. Os resultados são descritivos, com uma rodada válida por navegador. O top 3 considera os cinco com RAM e CPU válidas na cena WebGL e tempo de carga local. Cada critério tem o mesmo peso e recebe uma nota proporcional à razão entre o menor valor do grupo e o valor observado. A GPU é exibida separadamente.
 
 ## O que você pode fazer no Kyzi
 
