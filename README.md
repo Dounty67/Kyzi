@@ -15,6 +15,16 @@
 
 </div>
 
+## Histórico de vídeos
+
+**Encontre o que você assistiu e continue de onde parou.** O Kyzi guarda os vídeos reconhecidos em uma lista própria, com busca por título ou site e o ponto em que você parou.
+
+Abra **Menu → Histórico de vídeos** e clique em um vídeo para retomar. A retomada depende do site.
+
+[![Histórico de vídeos do Kyzi com busca, duração e o ponto salvo de um vídeo](midia/historico-videos.png)](midia/historico-videos.png)
+
+*Captura do Kyzi com um vídeo de teste.*
+
 ## Kyzi vs Firefox
 
 <img src="midia/comparativo.svg" width="100%" alt="Kyzi e Firefox no Windows x64. Instaladores de 22,6 e 93,1 MiB. RAM privada com dez abas de 260,5 e 528,3 MiB. Memória comprometida de 657,4 e 855,0 MiB.">
@@ -65,7 +75,7 @@ Em **Configurações → Vídeo e legendas**, ative o player. Nos vídeos compat
 <img src="midia/player.gif" width="92%" alt="Demonstração do player com velocidade, faixa de legendas e salto de dez segundos">
 </div>
 
-O **Histórico de vídeos** guarda o ponto em que você parou. A retomada depende de o site permitir o controle da reprodução. Vídeos protegidos ou com controles próprios podem ter limitações.
+Veja também o [Histórico de vídeos](#histórico-de-vídeos).
 
 ## Encontre o que precisa
 
