@@ -15,7 +15,7 @@
 
 </div>
 
-## Kyzi vs. Firefox
+## Kyzi vs Firefox
 
 <img src="midia/comparativo.svg" width="100%" alt="Kyzi e Firefox no Windows x64. Instaladores de 22,6 e 93,1 MiB. RAM privada com dez abas de 260,5 e 528,3 MiB. Memória comprometida de 657,4 e 855,0 MiB.">
 
