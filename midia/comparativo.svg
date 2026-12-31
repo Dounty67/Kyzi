@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 512">
+<title>Kyzi vs. Firefox · Download e memória</title>
+<defs>
+<linearGradient id="night" x2="1" y2=".6"><stop stop-color="#0a1625"/><stop offset="1" stop-color="#201934"/></linearGradient>
+<linearGradient id="sea"><stop stop-color="#50aaff"/><stop offset="1" stop-color="#34f5cb"/></linearGradient>
+</defs>
+<rect width="1000" height="512" rx="28" fill="url(#night)"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f5f6ff">
+<g font-size="20" font-weight="600">
+<circle cx="46" cy="43" r="8" fill="#34f5cb"/><text x="65" y="50">Kyzi 0.4.9</text>
+<circle cx="233" cy="43" r="8" fill="#c6aaff"/><text x="252" y="50">Firefox 162.0.2</text>
+<text x="956" y="50" text-anchor="end" fill="#bbb9d4">Windows x64</text></g><g transform="translate(40 75)"><path d="M0 0H920" stroke="#393953"/><text y="37" font-weight="650" font-size="25">Instalador completo¹</text><text x="920" y="41" text-anchor="end" font-size="32" font-weight="bold" fill="#52f4d2">−75,8%</text><rect y="55" width="170.78" height="17" rx="8.5" fill="url(#sea)"/><text x="920" y="72" text-anchor="end" font-size="22">22,6 MiB</text><rect y="87" width="705.00" height="17" rx="8.5" fill="#c6aaff"/><text x="920" y="104" text-anchor="end" font-size="22">93,1 MiB</text></g><g transform="translate(40 206)"><path d="M0 0H920" stroke="#393953"/><text y="37" font-weight="650" font-size="25">RAM privada  ·  10 abas</text><text x="920" y="41" text-anchor="end" font-size="32" font-weight="bold" fill="#52f4d2">−50,7%</text><rect y="55" width="347.63" height="17" rx="8.5" fill="url(#sea)"/><text x="920" y="72" text-anchor="end" font-size="22">260,5 MiB</text><rect y="87" width="705.00" height="17" rx="8.5" fill="#c6aaff"/><text x="920" y="104" text-anchor="end" font-size="22">528,3 MiB</text></g><g transform="translate(40 337)"><path d="M0 0H920" stroke="#393953"/><text y="37" font-weight="650" font-size="25">Memória comprometida  ·  10 abas</text><text x="920" y="41" text-anchor="end" font-size="32" font-weight="bold" fill="#52f4d2">−23,1%</text><rect y="55" width="542.07" height="17" rx="8.5" fill="url(#sea)"/><text x="920" y="72" text-anchor="end" font-size="22">657,4 MiB</text><rect y="87" width="705.00" height="17" rx="8.5" fill="#c6aaff"/><text x="920" y="104" text-anchor="end" font-size="22">855,0 MiB</text></g><text x="40" y="484" font-size="18" fill="#c9c7e3">¹ O WebView2 é compartilhado e fica fora do instalador do Kyzi. Cada par usa sua própria escala.</text></g></svg>

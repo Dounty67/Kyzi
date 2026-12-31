@@ -6,38 +6,47 @@
 
 ### Organize suas abas. Continue seus vídeos de onde parou.
 
-[![Instalar o Kyzi](https://img.shields.io/badge/Instalar_Kyzi-0.4.9_Beta-39e6d0?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.9/Kyzi-Setup-0.4.9.exe)
+[![Instalar o Kyzi](https://img.shields.io/badge/Instalar_Kyzi-22%2C6_MiB-39e6d0?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.9/Kyzi-Setup-0.4.9.exe)
 [![Downloads de versões do Kyzi](https://img.shields.io/github/downloads/Dounty67/Kyzi/total?style=for-the-badge&label=Downloads&color=69e3c0&labelColor=182631)](https://github.com/Dounty67/Kyzi/releases)
 
 **Windows x64**　·　Interface em **Rust**　·　**5 idiomas**　·　Temas claro, escuro e AMOLED
 
 [Baixar só o executável](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.9/Kyzi-0.4.9.exe)　·　[Extensões](EXTENSOES.md)　·　[Privacidade](PRIVACIDADE.md)　·　[Conferir SHA-256](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.9/SHA256SUMS.txt)
 
-<img src="midia/inicio.png" width="100%" alt="Kyzi no tema AMOLED com pesquisa Google e atalhos para favoritos, histórico, extensões e importação">
-
 </div>
 
-## Quanto de RAM o Kyzi usou com 10 abas?
+## Kyzi vs. Firefox
 
-<img src="midia/ram.svg" width="100%" alt="RAM privada em repouso com dez abas. Kyzi 0.4.9 usou 260,5 MiB e Firefox 162.0.2 usou 528,3 MiB.">
+<img src="midia/comparativo.svg" width="100%" alt="Kyzi e Firefox no Windows x64. Instaladores de 22,6 e 93,1 MiB. RAM privada com dez abas de 260,5 e 528,3 MiB. Memória comprometida de 657,4 e 855,0 MiB.">
 
-No nosso teste local, o Kyzi usou **50,7% menos RAM privada** que o Firefox, uma diferença de 267,8 MiB. Das dez abas, sete ficaram ativas e três foram suspensas. Todas voltaram sem recarregar.
+**O que entra no download?** O Firefox inclui seu motor no instalador completo. O Kyzi usa o [WebView2 compartilhado do Windows](https://developer.microsoft.com/microsoft-edge/webview2/). Se ele estiver ausente, será necessário baixá-lo separadamente.
 
 <details>
-<summary><strong>Como medimos a memória dos dois navegadores</strong></summary>
+<summary><strong>Ver os números, as fontes e as condições do teste</strong></summary>
 
-Testamos no mesmo PC com Windows 11 x64, perfis temporários sem extensões pessoais e dez páginas locais. Cada página tinha 1.200 itens e solicitava uma atualização a cada 250 ms. Medimos os processos de cada navegador entre os segundos 70 e 88, sem interação.
+| Medida | Kyzi 0.4.9 | Firefox 162.0.2 | Diferença |
+|:---|---:|---:|---:|
+| Instalador para Windows x64 | **22,6 MiB** | 93,1 MiB | 75,8% menor |
+| RAM privada em repouso | **260,5 MiB** | 528,3 MiB | 50,7% menor |
+| Memória comprometida em repouso | **657,4 MiB** | 855,0 MiB | 23,1% menor |
 
-| Medida em repouso | Kyzi 0.4.9 Beta | Firefox 162.0.2 |
-| --- | ---: | ---: |
-| RAM privada | **260,5 MiB** | 528,3 MiB |
-| Memória comprometida | **657,4 MiB** | 855,0 MiB |
+**Download.** Comparamos o [instalador publicado do Kyzi](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.9/Kyzi-Setup-0.4.9.exe) (23.654.400 bytes) com o [instalador completo do Firefox em português do Brasil](https://archive.mozilla.org/pub/firefox/releases/162.0.2/win64/pt-BR/) (97.647.328 bytes), conferido com o [SHA-512 da Mozilla](https://archive.mozilla.org/pub/firefox/releases/162.0.2/SHA512SUMS). A comparação mede o arquivo baixado. O espaço necessário após instalar é diferente.
 
-A RAM privada conta a memória física de uso exclusivo dos processos. A memória comprometida inclui o que o Windows se compromete a fornecer, inclusive por meio do arquivo de paginação. Os valores não devem ser somados.
+**Memória.** Usamos o mesmo PC com Windows 11 x64 e perfis temporários sem extensões pessoais. Cada uma das dez páginas locais tinha 1.200 itens e solicitava uma atualização a cada 250 ms. Medimos os processos de cada navegador entre os segundos 70 e 88, sem interação. No Kyzi, sete abas ficaram ativas e três suspensas. Todas voltaram sem recarregar.
 
-O Kyzi teve uma rodada e o Firefox, duas em uma medição anterior. Sites, extensões e tarefas em segundo plano mudam o resultado. A comparação representa este cenário específico.
+A RAM privada mede a memória física de uso exclusivo dos processos. A memória comprometida inclui também o que o Windows pode fornecer pelo arquivo de paginação. Não some as duas medidas.
+
+O Kyzi teve uma rodada e o Firefox teve duas em uma medição anterior. Sites, extensões e tarefas em segundo plano podem mudar os resultados. Os percentuais foram calculados antes do arredondamento.
 
 </details>
+
+## O que você pode fazer no Kyzi
+
+| Abas inteligentes | Vídeos com histórico próprio | Backup no seu GitHub |
+|:---|:---|:---|
+| O Kyzi ajusta o grupo ativo de duas a sete abas por janela conforme a RAM disponível. Reprodução, downloads e impressões detectados podem manter outras abas ativas. | Encontre um vídeo pelo título ou pelo site e retome do ponto salvo. Em páginas compatíveis, abra legendas locais ou estique a imagem sem cortar as bordas. | Guarde seus favoritos em um repositório privado. Você escolhe quando conectar o GitHub e guarda a frase de recuperação. |
+
+<img src="midia/inicio.png" width="100%" alt="Kyzi no tema AMOLED com pesquisa Google e atalhos para favoritos, histórico, extensões e importação">
 
 ## Volte no seu ritmo
 
@@ -58,13 +67,9 @@ Em **Configurações → Vídeo e legendas**, ative o player. Nos vídeos compat
 
 O **Histórico de vídeos** guarda o ponto em que você parou. A retomada depende de o site permitir o controle da reprodução. Vídeos protegidos ou com controles próprios podem ter limitações.
 
-## Ache o ajuste pelo nome
+## Encontre o que precisa
 
-Abra as configurações com **Ctrl + ,** e procure por “RAM”, “cookies” ou “idioma”. A interface acompanha o idioma do Windows ou usa sua escolha entre **Português (Brasil), English, Español, 日本語 e 简体中文**.
-
-<div align="center">
-<img src="midia/preferencias.gif" width="92%" alt="Tela de histórico e busca por RAM nas configurações do Kyzi">
-</div>
+Use **Ctrl + ,** e pesquise por “RAM”, “cookies” ou “idioma”. O Kyzi acompanha o idioma do Windows e permite escolher entre português do Brasil, inglês, espanhol, japonês e chinês simplificado.
 
 | Quero… | Onde encontrar |
 | --- | --- |
@@ -73,12 +78,6 @@ Abra as configurações com **Ctrl + ,** e procure por “RAM”, “cookies” 
 | Traduzir páginas | Ative **TWP** nas recomendações de extensões. O serviço de tradução recebe o texto a traduzir. |
 | Guardar os favoritos em outro PC | **Perfis e sincronização** → conecte o GitHub e guarde a frase de recuperação. O backup privado é opcional. |
 | Escolher o que apagar ao sair | **Privacidade e segurança → Limpar ao fechar**. A opção começa desligada. |
-
-## O que mudou na beta 0.4.9
-
-- **Histórico de vídeos mais discreto.** A verificação é periódica. Vídeos muito curtos podem passar sem registro.
-- **Abas que se adaptam à memória disponível.** O modo Inteligente mantém de duas a sete abas recentes ativas por janela. As sete recentes ficam protegidas contra descarte automático.
-- **Suas tarefas têm prioridade.** Reprodução, downloads e impressões detectados podem manter mais abas ativas. Para abrir uma exceção, clique com o botão direito na aba e escolha **Manter aba ativa**.
 
 <details>
 <summary><strong>Instalação, atualização e remoção</strong></summary>
