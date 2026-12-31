@@ -12,7 +12,7 @@ A coluna de resultados indica a versão conferida em cada caso. Na 0.3.0 Beta, o
 | uBlock Origin Lite | **Chrome Web Store → Adicionar ao Kyzi** | No Kyzi 0.2.4, o painel reconheceu o site e o nível de filtragem e reutilizou a aba de opções. |
 | AdGuard | **AdGuard** baixa e confere o pacote oficial 5.6.4 | No Kyzi 0.2.4, a engrenagem abriu e reutilizou a aba de opções. |
 | Legenda PT Instant | **Importar ZIP** da edição para Kyzi | O painel reconheceu a faixa PT-BR de um vídeo local e ativou um SRT. O teste simulou a seleção do arquivo e não avaliou buscas em sites. |
-| SponsorBlock | O atalho pesquisa na loja selecionada | Instalação e salto de trechos no YouTube sem teste. |
+| SponsorBlock | O atalho pesquisa na Chrome Web Store | Instalação e salto de trechos no YouTube sem teste. |
 
 Os testes do uBlock Origin Lite e do AdGuard não mediram o bloqueio de anúncios. Ao traduzir, o TWP envia o texto ao serviço escolhido, inclusive nas traduções automáticas. A tradução da página principal exclui os quadros incorporados.
 

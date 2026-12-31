@@ -1,0 +1,15 @@
+{
+  "versao": "0.4.10",
+  "titulo": "Kyzi 0.4.10",
+  "data": "31/12/2026",
+  "novidades": [
+    "Escolha como o vídeo ocupa a tela, com opção de esticar sem cortar a imagem.",
+    "A confirmação para fechar várias abas agora segue o tema do Kyzi.",
+    "A busca de extensões agora leva à Chrome Web Store."
+  ],
+  "download": "https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.10/Kyzi-0.4.10.exe",
+  "sha256": "024678ec224e03d4533bc762269d52f118d6fa9c4e51e0eb189bc17af71dcd63",
+  "tamanho": 21703680,
+  "edicao": "kyzi-windows-x64",
+  "assinatura": "afcb03e2b70bd4c9f0fc06bce5de128c4bb56d683458ccb4112a5911fdae4002ddc39081c17d129af90cd955e2779c3d5f1409b8fbb31e880e738fb8ef4dd609"
+}
