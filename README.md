@@ -25,30 +25,11 @@ Abra **Menu → Histórico de vídeos** e clique em um vídeo para retomar. A re
 
 *Captura do Kyzi com um vídeo de teste.*
 
-## Kyzi vs Firefox
+## Comparativo de navegadores
 
-<img src="midia/comparativo.svg" width="100%" alt="Kyzi e Firefox no Windows x64. Instaladores de 22,6 e 93,1 MiB. RAM privada com dez abas de 260,5 e 528,3 MiB. Memória comprometida de 657,4 e 855,0 MiB.">
+<img src="midia/comparativo-navegadores.png" width="100%" alt="Teste rápido de Kyzi, Brave, Chrome, Firefox, Lys, Opera GX, Opera One e Vivaldi no Windows 11. O gráfico mostra RAM privada, CPU, GPU e tempo de carga local. Chrome ficou sem medição válida.">
 
-**O que entra no download?** O Firefox inclui seu motor no instalador completo. O Kyzi usa o [WebView2 compartilhado do Windows](https://developer.microsoft.com/microsoft-edge/webview2/). Se ele estiver ausente, será necessário baixá-lo separadamente.
-
-<details>
-<summary><strong>Ver os números, as fontes e as condições do teste</strong></summary>
-
-| Medida | Kyzi 0.4.9 | Firefox 162.0.2 | Diferença |
-|:---|---:|---:|---:|
-| Instalador para Windows x64 | **22,6 MiB** | 93,1 MiB | 75,8% menor |
-| RAM privada em repouso | **260,5 MiB** | 528,3 MiB | 50,7% menor |
-| Memória comprometida em repouso | **657,4 MiB** | 855,0 MiB | 23,1% menor |
-
-**Download.** Comparamos o [instalador publicado do Kyzi](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.9/Kyzi-Setup-0.4.9.exe) (23.654.400 bytes) com o [instalador completo do Firefox em português do Brasil](https://archive.mozilla.org/pub/firefox/releases/162.0.2/win64/pt-BR/) (97.647.328 bytes), conferido com o [SHA-512 da Mozilla](https://archive.mozilla.org/pub/firefox/releases/162.0.2/SHA512SUMS). A comparação mede o arquivo baixado. O espaço necessário após instalar é diferente.
-
-**Memória.** Usamos o mesmo PC com Windows 11 x64 e perfis temporários sem extensões pessoais. Cada uma das dez páginas locais tinha 1.200 itens e solicitava uma atualização a cada 250 ms. Medimos os processos de cada navegador entre os segundos 70 e 88, sem interação. No Kyzi, sete abas ficaram ativas e três suspensas. Todas voltaram sem recarregar.
-
-A RAM privada mede a memória física de uso exclusivo dos processos. A memória comprometida inclui também o que o Windows pode fornecer pelo arquivo de paginação. Não some as duas medidas.
-
-O Kyzi teve uma rodada e o Firefox teve duas em uma medição anterior. Sites, extensões e tarefas em segundo plano podem mudar os resultados. Os percentuais foram calculados antes do arredondamento.
-
-</details>
+Mesma página local com uma aba declarada, 6 segundos de repouso e 20 segundos de WebGL. O gráfico mostra as médias de recursos durante o WebGL. Os perfis estavam em uso e a área útil variou. Os resultados são descritivos, com uma rodada válida por navegador e sem ranking.
 
 ## O que você pode fazer no Kyzi
 
