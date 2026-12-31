@@ -1,15 +1,14 @@
 {
-  "versao": "0.4.12",
-  "titulo": "Kyzi 0.4.12",
+  "versao": "0.4.13",
+  "titulo": "Kyzi 0.4.13",
   "data": "31/12/2026",
   "novidades": [
-    "Sites compatíveis mudam de tema sem recarregar.",
-    "O AdGuard ativo pode concluir a inicialização antes de abrir um vídeo do YouTube.",
-    "Abra HTML e PDF do Explorer em abas do Kyzi."
+    "Cada nova versão tem seu próprio aviso de atualização.",
+    "O Kyzi verifica atualizações a cada 30 minutos durante o uso."
   ],
-  "download": "https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.12/Kyzi-0.4.12.exe",
-  "sha256": "393837ef48c774d048174746a0a10bd40cb9e420c27d859d301be5f18a21e727",
-  "tamanho": 21740032,
+  "download": "https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.13/Kyzi-0.4.13.exe",
+  "sha256": "874c6c3cf523ba83ae1107dee1c49e30edca9ef4c0a8434a58b2695361f10cae",
+  "tamanho": 21744128,
   "edicao": "kyzi-windows-x64",
-  "assinatura": "e626cae162da712bbf08a293c1cdc9be1d233d16dbb2515b760280853c8bf80a97afdb09e3fb2bb60aa657b67d4113a4708e99f218d70e035c211b0b3f8ef908"
+  "assinatura": "3ffd4ce8ac89fa3995fc42a68f1a350d29eeb75242dab4682dadb456694c44b7d87a3f348d1717765f07da0fd0c4ba3bc2d4487768f3a4e792e2cc39f08e9d05"
 }
