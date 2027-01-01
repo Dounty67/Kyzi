@@ -2,11 +2,11 @@
 
 <img src="midia/kyzi.png" width="132" alt="Gatinho do Kyzi na lua turquesa">
 
-# Kyzi Browser
+# Kyzi Browser — navegador para Windows
 
-**Navegador leve para Windows x64 com interface em Rust e Microsoft Edge WebView2**
+**Navegador para Windows x64 com interface em Rust e motor Chromium via Microsoft Edge WebView2.**
 
-Kyzi is a lightweight web browser for Windows with a Rust interface, adaptive tab management and video resume on supported sites. [English guide](#english-guide)
+Kyzi is a Windows web browser with a Rust interface, adaptive tab management and video resume on supported sites. [English guide](#english-guide)
 
 ### Organize suas abas. Continue seus vídeos de onde parou.
 
@@ -14,6 +14,8 @@ Kyzi is a lightweight web browser for Windows with a Rust interface, adaptive ta
 [![Downloads de versões do Kyzi](https://img.shields.io/github/downloads/Dounty67/Kyzi/total?style=for-the-badge&label=Downloads&color=69e3c0&labelColor=182631)](https://github.com/Dounty67/Kyzi/releases)
 
 **Windows x64**　·　Interface em **Rust**　·　**5 idiomas**　·　Temas claro, escuro e AMOLED
+
+[Site oficial do Kyzi](https://dounty67.github.io/Kyzi/) · [Versão mais recente](https://github.com/Dounty67/Kyzi/releases/latest) · [Dados do comparativo](benchmark/README.md)
 
 [Baixar só o executável](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.13/Kyzi-0.4.13.exe)　·　[Extensões](EXTENSOES.md)　·　[Privacidade](PRIVACIDADE.md)　·　[Conferir SHA-256](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.13/SHA256SUMS.txt)
 
@@ -35,9 +37,11 @@ Abra **Menu → Histórico de vídeos** e clique em um vídeo para retomar. A re
 
 ## Comparativo de navegadores
 
-<img src="midia/comparativo-navegadores.png" width="100%" alt="Teste rápido de Kyzi, Brave, Chrome, Firefox, Lys, Opera GX, Opera One e Vivaldi no Windows 11. O gráfico mostra RAM privada, CPU, GPU e tempo de carga local. Chrome ficou sem medição válida.">
+[![Medições de RAM privada, CPU e carga local em sete navegadores no Windows 11](midia/comparativo-navegadores.png)](midia/comparativo-navegadores.png)
 
-Mesma página local com uma aba declarada, 6 segundos de repouso e 20 segundos de WebGL. O gráfico mostra as médias de recursos durante o WebGL. Os perfis estavam em uso e a área útil variou. Os resultados são descritivos, com uma rodada válida por navegador. A classificação considera os cinco com RAM e CPU válidas na cena WebGL e tempo de carga local. Cada critério tem o mesmo peso e recebe uma nota proporcional à razão entre o menor valor do grupo e o valor observado. A GPU é exibida separadamente. Opera GX e Opera One ficaram sem CPU válida na cena WebGL. A rodada do Chrome foi descartada.
+Em uma rodada com a mesma página local no Windows 11, **o Kyzi registrou 149,17 MiB de RAM privada e 1,104% da capacidade total de CPU durante a cena WebGL2, com 50,3 ms de carga da página**. A área útil e a escala variaram, e usamos os perfis que já estavam em uso. As médias de RAM e CPU usam dez amostras completas. O tempo de carga vem de uma navegação por navegador.
+
+[Metodologia e 70 amostras](benchmark/README.md) · [Resultados em CSV](benchmark/resultados.csv)
 
 ## O que você pode fazer no Kyzi
 
@@ -99,7 +103,7 @@ Kyzi uses Microsoft Edge WebView2 (Chromium) to display websites. This is the of
 - **[Download Kyzi for Windows](https://github.com/Dounty67/Kyzi/releases)** and compare the installer’s SHA-256 checksum with the file in the same release. Beta executables do not have an Authenticode signature. If needed, install the [WebView2 Evergreen x64 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 - **Memory management.** Lazy loading restores the selected tab first. Kyzi adjusts the active group to two through seven tabs per window based on available RAM. Playback, downloads and printing can keep additional tabs active. You can also suspend background tabs manually.
 - **Video history.** Search by title or website and resume playback where you left off on supported sites. The optional player supports local subtitles and playback speed controls.
-- **[Windows 11 browser benchmark](#comparativo-de-navegadores).** The chart reports private memory, CPU and GPU usage during a short WebGL test, along with local page load time. Profiles and viewport sizes varied. A single run per browser cannot establish typical memory use across real websites.
+- **[Windows 11 browser benchmark](#comparativo-de-navegadores).** The chart shows private memory, CPU and local page load time. Profiles and viewport sizes varied. See the [measurement protocol and dataset](benchmark/README.md). [Official Kyzi website in English](https://dounty67.github.io/Kyzi/en/).
 
 ---
 
