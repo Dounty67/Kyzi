@@ -15,7 +15,7 @@ Kyzi is a Windows web browser with a Rust interface, adaptive tab management and
 
 **Windows x64**　·　Interface em **Rust**　·　**5 idiomas**　·　Temas claro, escuro e AMOLED
 
-[Site oficial do Kyzi](https://dounty67.github.io/Kyzi/) · [Versão mais recente](https://github.com/Dounty67/Kyzi/releases/latest) · [Dados do comparativo](benchmark/README.md)
+[Kyzi, navegador para Windows](https://dounty67.github.io/Kyzi/) · [Versão mais recente](https://github.com/Dounty67/Kyzi/releases/latest) · [Dados do comparativo](benchmark/README.md)
 
 [Baixar só o executável](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.13/Kyzi-0.4.13.exe)　·　[Extensões](EXTENSOES.md)　·　[Privacidade](PRIVACIDADE.md)　·　[Conferir SHA-256](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.13/SHA256SUMS.txt)
 
@@ -41,7 +41,7 @@ Abra **Menu → Histórico de vídeos** e clique em um vídeo para retomar. A re
 
 Em uma rodada com a mesma página local no Windows 11, **o Kyzi registrou 149,17 MiB de RAM privada e 1,104% da capacidade total de CPU durante a cena WebGL2, com 50,3 ms de carga da página**. A área útil e a escala variaram, e usamos os perfis que já estavam em uso. As médias de RAM e CPU usam dez amostras completas. O tempo de carga vem de uma navegação por navegador.
 
-[Metodologia e 70 amostras](benchmark/README.md) · [Resultados em CSV](benchmark/resultados.csv)
+[Comparativo com gráfico e tabela](https://dounty67.github.io/Kyzi/comparativo/) · [Metodologia e 70 amostras](benchmark/README.md) · [Resultados em CSV](benchmark/resultados.csv)
 
 ## O que você pode fazer no Kyzi
 

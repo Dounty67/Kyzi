@@ -2,7 +2,7 @@
 
 Em 31 de dezembro de 2026, observamos sete navegadores abrindo a mesma página local no Windows 11. Este relatório usa uma rodada concluída por navegador e os arquivos gerados pelo **Comparador de Navegadores 2.1**, em modo observador.
 
-[Ver o gráfico](../midia/comparativo-navegadores.png)
+[Comparativo de navegadores no site](https://dounty67.github.io/Kyzi/comparativo/) · [Ver o gráfico](../midia/comparativo-navegadores.png)
 
 ## Resultados publicados
 

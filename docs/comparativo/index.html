@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparativo de navegadores para Windows 11 | Kyzi Browser</title>
+  <meta name="description" content="Veja RAM privada e carga local de sete navegadores no Windows 11, além da CPU dos cinco com série completa. Confira as amostras do comparativo do Kyzi no GitHub.">
+  <link rel="canonical" href="https://dounty67.github.io/Kyzi/comparativo/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Comparativo de navegadores para Windows 11">
+  <meta property="og:description" content="Medições de sete navegadores no Windows 11, com as séries disponíveis, metodologia e dados no GitHub.">
+  <meta property="og:url" content="https://dounty67.github.io/Kyzi/comparativo/">
+  <meta property="og:image" content="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/comparativo-navegadores.png">
+  <meta property="og:image:alt" content="Gráfico com RAM privada, CPU e carga local medidas em sete navegadores">
+  <link rel="icon" href="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/kyzi.png" type="image/png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="wrap header">
+    <a class="brand" href="../">
+      <img src="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/kyzi.png" width="36" height="36" alt="">
+      Kyzi Browser
+    </a>
+    <nav aria-label="Navegação">
+      <a href="../">Sobre o Kyzi</a>
+      <a href="#medicoes">Medições</a>
+      <a href="https://github.com/Dounty67/Kyzi/releases/latest">Baixar Kyzi</a>
+    </nav>
+  </header>
+
+  <main class="wrap report">
+    <h1>Comparativo de navegadores para Windows 11</h1>
+    <p>Em <time datetime="2026-12-31">31 de dezembro de 2026</time>, medimos sete navegadores na mesma página local. Os resultados descrevem uma rodada por navegador, com perfis em uso e áreas úteis de tamanhos diferentes.</p>
+
+    <section aria-labelledby="medicoes">
+      <h2 id="medicoes">Medições por navegador</h2>
+      <div class="report-table" tabindex="0" role="region" aria-labelledby="medicoes">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Navegador</th>
+              <th scope="col">RAM privada (MiB)</th>
+              <th scope="col">CPU do navegador (%)</th>
+              <th scope="col">Carga local (ms)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Brave</th><td>147,80</td><td>0,805</td><td>64,6</td></tr>
+            <tr><th scope="row">Firefox</th><td>469,62</td><td>0,716</td><td>143,0</td></tr>
+            <tr class="report-kyzi"><th scope="row">Kyzi</th><td>149,17</td><td>1,104</td><td>50,3</td></tr>
+            <tr><th scope="row">Lys</th><td>137,93</td><td>0,790</td><td>64,2</td></tr>
+            <tr><th scope="row">Opera One</th><td>366,05</td><td>—</td><td>80,9</td></tr>
+            <tr><th scope="row">Opera GX</th><td>481,21</td><td>—</td><td>55,6</td></tr>
+            <tr><th scope="row">Vivaldi</th><td>315,29</td><td>0,727</td><td>55,1</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>RAM e CPU são médias de dez amostras durante a cena WebGL2. A CPU indica a parcela da capacidade da máquina atribuída ao navegador. O travessão indica uma série de CPU incompleta. A carga local vai até o fim do evento de carregamento.</p>
+    </section>
+
+    <section aria-labelledby="dados">
+      <h2 id="dados">Gráfico e dados do teste</h2>
+      <p>Os arquivos publicados incluem as 70 amostras de recursos, as condições de cada rodada e o script que recalcula os valores do gráfico.</p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/Dounty67/Kyzi/tree/main/benchmark">Ver metodologia no GitHub</a>
+        <a class="button" href="https://github.com/Dounty67/Kyzi/blob/main/benchmark/resultados.csv">Abrir resultados em CSV</a>
+      </div>
+      <figure class="report-chart">
+        <a href="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/comparativo-navegadores.png">
+          <img src="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/comparativo-navegadores.png" width="1120" height="1254" loading="lazy" alt="Comparativo de RAM privada, CPU no WebGL2 e tempo de carga local dos navegadores com medições válidas">
+        </a>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Kyzi Browser · Dounty67</span>
+    <nav aria-label="Informações do projeto">
+      <a href="../">Site oficial</a>
+      <a href="https://github.com/Dounty67/Kyzi">Repositório</a>
+    </nav>
+  </footer>
+</body>
+</html>
