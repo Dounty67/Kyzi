@@ -1,14 +1,15 @@
 {
-  "versao": "0.4.13",
-  "titulo": "Kyzi 0.4.13",
-  "data": "31/12/2026",
+  "versao": "0.4.14",
+  "titulo": "Kyzi 0.4.14",
+  "data": "01/01/2027",
   "novidades": [
-    "Cada nova versão tem seu próprio aviso de atualização.",
-    "O Kyzi verifica atualizações a cada 30 minutos durante o uso."
+    "Ative ou desative o AdGuard nas configurações de privacidade.",
+    "A troca de abas ganhou transições suaves.",
+    "Ao fechar várias abas, veja a página desfocada ao fundo."
   ],
-  "download": "https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.13/Kyzi-0.4.13.exe",
-  "sha256": "874c6c3cf523ba83ae1107dee1c49e30edca9ef4c0a8434a58b2695361f10cae",
-  "tamanho": 21744128,
+  "download": "https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.14/Kyzi-0.4.14.exe",
+  "sha256": "9d4822749e65ce2d36dcfb10cb0a183824436e5570c2f479a9db9597169947ca",
+  "tamanho": 21793792,
   "edicao": "kyzi-windows-x64",
-  "assinatura": "3ffd4ce8ac89fa3995fc42a68f1a350d29eeb75242dab4682dadb456694c44b7d87a3f348d1717765f07da0fd0c4ba3bc2d4487768f3a4e792e2cc39f08e9d05"
+  "assinatura": "82b371832850ede66e4bdc8d066c3f2589547f15a3dfa0c9fc0c9b7fc4c6a21e1fd69e5f7e8e809d35ed3b8a82006439c0bc47d72807cda54e0c74dbf0394206"
 }
