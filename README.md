@@ -15,7 +15,7 @@ Kyzi is a Windows web browser with a Rust interface, adaptive tab management and
 
 **Windows x64**　·　Interface em **Rust**　·　**5 idiomas**　·　Temas claro, escuro e AMOLED
 
-[Kyzi, navegador para Windows](https://dounty67.github.io/Kyzi/) · [Versão mais recente](https://github.com/Dounty67/Kyzi/releases/latest) · [Dados do comparativo](benchmark/README.md)
+[Kyzi, navegador para Windows](https://dounty67.github.io/Kyzi/) · [Versão mais recente](https://github.com/Dounty67/Kyzi/releases/latest)
 
 [Baixar só o executável](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.14/Kyzi-0.4.14.exe)　·　[Extensões](EXTENSOES.md)　·　[Privacidade](PRIVACIDADE.md)　·　[Conferir SHA-256](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.14/SHA256SUMS.txt)
 
@@ -39,15 +39,7 @@ Abra **Menu → Histórico de vídeos** e clique em um vídeo para retomar. A re
 
 [![Histórico de vídeos do Kyzi com busca, duração e o ponto salvo de um vídeo](midia/historico-videos.png)](midia/historico-videos.png)
 
-*Captura do Kyzi com um vídeo de teste.*
-
-## Comparativo de navegadores
-
-[![Medições de RAM privada, CPU e carga local em sete navegadores no Windows 11](midia/comparativo-navegadores.png)](midia/comparativo-navegadores.png)
-
-Em uma rodada com a mesma página local no Windows 11, **o Kyzi registrou 149,17 MiB de RAM privada e 1,104% da capacidade total de CPU durante a cena WebGL2, com 50,3 ms de carga da página**. A área útil e a escala variaram, e usamos os perfis que já estavam em uso. As médias de RAM e CPU usam dez amostras completas. O tempo de carga vem de uma navegação por navegador.
-
-[Comparativo com gráfico e tabela](https://dounty67.github.io/Kyzi/comparativo/) · [Metodologia e 70 amostras](benchmark/README.md) · [Resultados em CSV](benchmark/resultados.csv)
+*Histórico de vídeos do Kyzi.*
 
 ## O que você pode fazer no Kyzi
 
@@ -98,7 +90,7 @@ O Kyzi usa o [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/m
 3. Escolha os atalhos e clique em **Instalar**. A instalação vale para o seu usuário do Windows. O executável avulso também grava o perfil no PC.
 4. Para remover a versão instalada, use **Configurações do Windows → Aplicativos → Aplicativos instalados → Kyzi → Desinstalar**.
 
-Quem usa uma versão de testes anterior deve instalar esta versão manualmente uma vez. O canal de atualização agora é próprio do Kyzi. A verificação da assinatura interna dos pacotes de atualização é independente do certificado do Windows.
+Quem usa uma versão de prévia anterior deve instalar esta versão manualmente uma vez. O canal de atualização agora é próprio do Kyzi. A verificação da assinatura interna dos pacotes de atualização é independente do certificado do Windows.
 
 </details>
 
@@ -109,7 +101,7 @@ Kyzi uses Microsoft Edge WebView2 (Chromium) to display websites. This is the of
 - **[Download Kyzi for Windows](https://github.com/Dounty67/Kyzi/releases)** and compare the installer’s SHA-256 checksum with the file in the same release. Beta executables do not have an Authenticode signature. If needed, install the [WebView2 Evergreen x64 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 - **Memory management.** Lazy loading restores the selected tab first. Kyzi adjusts the active group to two through seven tabs per window based on available RAM. Playback, downloads and printing can keep additional tabs active. You can also suspend background tabs manually.
 - **Video history.** Search by title or website and resume playback where you left off on supported sites. The optional player supports local subtitles and playback speed controls.
-- **[Windows 11 browser benchmark](#comparativo-de-navegadores).** The chart shows private memory, CPU and local page load time. Profiles and viewport sizes varied. See the [measurement protocol and dataset](benchmark/README.md). [Official Kyzi website in English](https://dounty67.github.io/Kyzi/en/).
+- [Official website in English](https://dounty67.github.io/Kyzi/en/).
 
 ---
 
