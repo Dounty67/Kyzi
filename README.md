@@ -2,7 +2,11 @@
 
 <img src="midia/kyzi.png" width="132" alt="Gatinho do Kyzi na lua turquesa">
 
-# Kyzi
+# Kyzi Browser
+
+**Navegador leve para Windows x64 com interface em Rust e Microsoft Edge WebView2**
+
+Kyzi is a lightweight web browser for Windows with a Rust interface, adaptive tab management and video resume on supported sites. [English guide](#english-guide)
 
 ### Organize suas abas. Continue seus vídeos de onde parou.
 
@@ -14,6 +18,10 @@
 [Baixar só o executável](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.13/Kyzi-0.4.13.exe)　·　[Extensões](EXTENSOES.md)　·　[Privacidade](PRIVACIDADE.md)　·　[Conferir SHA-256](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.13/SHA256SUMS.txt)
 
 </div>
+
+## Como o Kyzi gerencia a memória
+
+Ao restaurar uma sessão, o Kyzi carrega primeiro a aba selecionada. As outras só carregam quando você as abre. Durante a navegação, o grupo ativo varia de duas a sete abas por janela conforme a RAM disponível. Atividades detectadas, como reprodução de mídia, podem manter outras abas ativas.
 
 ## Histórico de vídeos
 
@@ -83,6 +91,15 @@ O Kyzi usa o [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/m
 Quem usa uma versão de testes anterior deve instalar esta versão manualmente uma vez. O canal de atualização agora é próprio do Kyzi. A verificação da assinatura interna dos pacotes de atualização é independente do certificado do Windows.
 
 </details>
+
+## English guide
+
+Kyzi uses Microsoft Edge WebView2 (Chromium) to display websites. This is the official distribution repository for the Windows x64 beta. Personal and internal use is free under the [proprietary license](LICENSE).
+
+- **[Download Kyzi for Windows](https://github.com/Dounty67/Kyzi/releases)** and compare the installer’s SHA-256 checksum with the file in the same release. Beta executables do not have an Authenticode signature. If needed, install the [WebView2 Evergreen x64 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+- **Memory management.** Lazy loading restores the selected tab first. Kyzi adjusts the active group to two through seven tabs per window based on available RAM. Playback, downloads and printing can keep additional tabs active. You can also suspend background tabs manually.
+- **Video history.** Search by title or website and resume playback where you left off on supported sites. The optional player supports local subtitles and playback speed controls.
+- **[Windows 11 browser benchmark](#comparativo-de-navegadores).** The chart reports private memory, CPU and GPU usage during a short WebGL test, along with local page load time. Profiles and viewport sizes varied. A single run per browser cannot establish typical memory use across real websites.
 
 ---
 
