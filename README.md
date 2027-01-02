@@ -34,12 +34,11 @@ Organize suas abas no PC e controle os vídeos por gestos no celular. [English g
 <summary><strong>Conheça a busca, o player e as configurações</strong></summary>
 
 <p align="center">
-  <img src="midia/android-inicio.png" width="29%" alt="Tela inicial com abas embaixo">
-  <img src="midia/android-busca.png" width="29%" alt="YouTube nas sugestões de pesquisa">
-  <img src="midia/android-video.png" width="29%" alt="Configurações do vídeo e das legendas">
+  <img src="midia/android-inicio.png" width="38%" alt="Tela inicial com abas embaixo">
+  <img src="midia/android-video.png" width="38%" alt="Configurações do vídeo e das legendas">
 </p>
 
-- **Busca** · Digite **yt** para encontrar o YouTube. Use a seta para completar o endereço sem abrir o site. As sugestões online do Google são opcionais.
+- **Busca** · Use a seta para completar o endereço sem abrir o site. As sugestões online do Google são opcionais.
 - **Player** · Um toque mostra os controles e dois toques nas laterais pulam dez segundos. Deslize à esquerda para ajustar o brilho e à direita para mudar o volume.
 - **Vídeo e legendas** · Escolha entre Original, Esticar, 4:3 e 16:9. Use a Legenda PT Instant em vídeos compatíveis.
 - **Navegação e abas** · Escolha entre perguntar, restaurar sempre ou nunca restaurar as abas ao abrir o Kyzi.
