@@ -28,7 +28,7 @@ Organize suas abas no PC e controle os vídeos por gestos no celular. [English g
 
 </div>
 
-**Para instalar**, baixe o APK acima e abra o arquivo no celular. Se já usa o Kyzi, escolha **Atualizar** para manter os dados. A partir da versão 0.4.17, o Kyzi avisa quando há uma atualização e mostra as novidades. Você escolhe quando baixar. Para verificar agora ou desligar a busca automática, abra **Configurações → Sobre o Kyzi**.
+**Para instalar**, baixe o APK acima e abra o arquivo no celular. Se já usa o Kyzi, escolha **Atualizar** para manter os dados. O Kyzi avisa quando há uma atualização e mostra as novidades. Você escolhe quando baixar. Para verificar agora ou desligar a busca automática, abra **Configurações → Sobre o Kyzi**.
 
 <details>
 <summary><strong>Conheça a busca, o player e as configurações</strong></summary>
@@ -127,7 +127,7 @@ O Kyzi usa o [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/m
 
 Kyzi is a web browser for Windows and Android. The Windows app uses Rust and Microsoft Edge WebView2. Android uses the system WebView.
 
-**Android 9 or later** · [Download the ARM64 APK](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.17/Kyzi.apk) or [the 32-bit ARM version](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.17/Kyzi-arm32.apk). Choose **Update** to keep your data. Starting with 0.4.17, Kyzi checks for updates automatically and lets you decide when to download.
+**Android 9 or later** · [Download the ARM64 APK](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.17/Kyzi.apk) or [the 32-bit ARM version](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.17/Kyzi-arm32.apk). Choose **Update** to keep your data. Kyzi checks for updates automatically and lets you decide when to download.
 
 Personal and internal use is free under the [proprietary license](LICENSE).
 
