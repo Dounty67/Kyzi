@@ -1,25 +1,24 @@
 {
-  "versionCode": 9,
-  "versionName": "0.4.20",
+  "versionCode": 10,
+  "versionName": "0.4.21",
   "notes": [
-    "Veja suas abas em miniaturas e encontre páginas abertas ou do histórico pela busca.",
-    "Ative sugestões do Google com fotos e descrições na barra de pesquisa.",
-    "Em Senhas e pagamentos, escolha o serviço de preenchimento do Android e acesse suas senhas e cartões no Google.",
-    "Feche a barra de tradução sem desfazer o texto traduzido. Você também pode ocultá-la em todas as abas.",
-    "Arraste sobre o vídeo para avançar ou voltar. Ao soltar, a reprodução continua do ponto escolhido.",
-    "A tela Downloads avisa quando o arquivo está pronto e permite abri-lo com um toque.",
-    "Legendas mais legíveis no YouTube e busca por série e episódio em vídeos incorporados."
+    "O Kyzi pergunta antes de abrir novas abas e redirecionamentos suspeitos. Escolha Bloquear nesta página para evitar avisos repetidos.",
+    "Os controles ficam à frente de vídeos abertos em janelas da página.",
+    "Com o Google selecionado, as sugestões com fotos enviam a busca ao Google enquanto você digita nas abas comuns.",
+    "Tire fotos sem sair do Kyzi quando um site pedir uma imagem.",
+    "Alterne entre câmera frontal e traseira. Confira a foto e escolha Refazer ou Usar foto.",
+    "As abas em que você usa a câmera ou anexa arquivos ficam sem miniatura para preservar sua privacidade."
   ],
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.20/Kyzi.apk",
-      "sha256": "22d850a399a52c2b60bfc51c6cfa2c34f47d01f3a710c2ffb07227dc85f1d819",
-      "size": 10267861
+      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.21/Kyzi.apk",
+      "sha256": "267e82375a60c5741d52e6e002b429d7aae8b38db4a69847ecef2b065edc6e38",
+      "size": 11506742
     },
     "armeabi-v7a": {
-      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.20/Kyzi-arm32.apk",
-      "sha256": "24045236b162a878856cbdabbc28198d78b7b9f7cf85978896a888668d8b5581",
-      "size": 9391321
+      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.21/Kyzi-arm32.apk",
+      "sha256": "a6f5a94d5d0925b442eeeca82f97172e4544a0a6ef6de19b2b41e2e8446d67e8",
+      "size": 10630206
     }
   }
 }
