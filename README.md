@@ -7,7 +7,7 @@
 Organize suas abas no PC e controle os vídeos por gestos no celular. [English guide](#english-guide)
 
 [![Instalar o Kyzi](https://img.shields.io/badge/Windows_x64-Instalador-39e6d0?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.17/Kyzi-Setup-0.4.17.exe)
-[![Baixar Kyzi para Android](https://img.shields.io/badge/Android-APK_ARM64-ac9bff?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.18/Kyzi.apk)
+[![Baixar Kyzi para Android](https://img.shields.io/badge/Android-APK_ARM64-ac9bff?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.19/Kyzi.apk)
 [![Downloads de versões do Kyzi](https://img.shields.io/github/downloads/Dounty67/Kyzi/total?style=for-the-badge&label=Downloads&color=69e3c0&labelColor=182631)](https://github.com/Dounty67/Kyzi/releases)
 
 [Site oficial](https://dounty67.github.io/Kyzi/)　·　[Android](#kyzi-para-android)　·　[Windows](#kyzi-para-windows)　·　[Versões](https://github.com/Dounty67/Kyzi/releases)
@@ -16,15 +16,15 @@ Organize suas abas no PC e controle os vídeos por gestos no celular. [English g
 
 ## Kyzi para Android
 
-[![Kyzi para Android com barra inferior, controles por gestos e bloqueio de anúncios. Telas reais do início e das configurações de vídeo.](midia/android.png)](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.18/Kyzi.apk)
+[![Kyzi para Android com barra inferior, controles por gestos e bloqueio de anúncios. Telas reais do início e das configurações de vídeo.](midia/android.png)](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.19/Kyzi.apk)
 
 <div align="center">
 
-[![Baixar o APK do Kyzi para Android](https://img.shields.io/badge/Baixar_APK-Android_ARM64-64ebcf?style=for-the-badge&logo=android&logoColor=64ebcf&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.18/Kyzi.apk)
+[![Baixar o APK do Kyzi para Android](https://img.shields.io/badge/Baixar_APK-Android_ARM64-64ebcf?style=for-the-badge&logo=android&logoColor=64ebcf&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.19/Kyzi.apk)
 
-**Android 9 ou superior**　·　9,7 MiB　·　0.4.18 Beta
+**Android 9 ou superior**　·　9,7 MiB　·　0.4.19 Beta
 
-[Versão para ARM de 32 bits](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.18/Kyzi-arm32.apk)　·　[Conferir SHA-256](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.18/SHA256SUMS.txt)　·　[Privacidade](https://dounty67.github.io/Kyzi/privacidade-android.html)
+[Versão para ARM de 32 bits](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.19/Kyzi-arm32.apk)　·　[Conferir SHA-256](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.19/SHA256SUMS.txt)　·　[Privacidade](https://dounty67.github.io/Kyzi/privacidade-android.html)
 
 </div>
 
@@ -127,7 +127,7 @@ O Kyzi usa o [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/m
 
 Kyzi is a web browser for Windows and Android. The Windows app uses Rust and Microsoft Edge WebView2. Android uses the system WebView.
 
-**Android 9 or later** · [Download the ARM64 APK](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.18/Kyzi.apk) or [the 32-bit ARM version](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.18/Kyzi-arm32.apk). Choose **Update** to keep your data. Kyzi checks for updates automatically and lets you decide when to download.
+**Android 9 or later** · [Download the ARM64 APK](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.19/Kyzi.apk) or [the 32-bit ARM version](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.19/Kyzi-arm32.apk). Choose **Update** to keep your data. Kyzi checks for updates automatically and lets you decide when to download.
 
 Personal and internal use is free under the [proprietary license](LICENSE).
 

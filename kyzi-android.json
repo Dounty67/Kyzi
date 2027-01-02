@@ -1,21 +1,21 @@
 {
-  "versionCode": 7,
-  "versionName": "0.4.18",
+  "versionCode": 8,
+  "versionName": "0.4.19",
   "notes": [
-    "Um toque mostra ou esconde os controles sem pausar o vídeo. O botão de reprodução ficou mais fácil de usar.",
-    "O PT Instant acompanha o vídeo na página e em tela cheia, sem esconder a imagem junto com as legendas.",
-    "Toque na barra de endereço para copiar o link. O bloqueio de anúncios antes dos vídeos também melhorou."
+    "O botão de girar fica no canto inferior direito. Um toque mostra ou esconde as barras mesmo depois de girar.",
+    "Os controles do site voltam ao sair do player do Kyzi.",
+    "A Legenda PT Instant reconhece faixas de texto em mais vídeos incorporados."
   ],
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.18/Kyzi.apk",
-      "sha256": "538e8074c35ed1dc5da1ce8c70556ad37152b3be2fc52de682f9067f00cc0fe8",
-      "size": 10206280
+      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.19/Kyzi.apk",
+      "sha256": "601f529e0911bdbe1aa825294ffa80838d6f4cba66295836c904f252c59b29f7",
+      "size": 10214613
     },
     "armeabi-v7a": {
-      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.18/Kyzi-arm32.apk",
-      "sha256": "f108c59cbe80d986c061b846b24cda09d9854a1ccda1de11f474085d661df4cf",
-      "size": 9333836
+      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.19/Kyzi-arm32.apk",
+      "sha256": "2d9d84b3104fe8cc4e940186a532e44e1a6e113f3c32f19d1bbfb113fb587aba",
+      "size": 9342169
     }
   }
 }
