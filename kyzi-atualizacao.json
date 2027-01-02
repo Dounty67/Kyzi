@@ -1,15 +1,13 @@
 {
-  "versao": "0.4.14",
-  "titulo": "Kyzi 0.4.14",
+  "versao": "0.4.15",
+  "titulo": "Kyzi 0.4.15",
   "data": "01/01/2027",
   "novidades": [
-    "Ative ou desative o AdGuard nas configurações de privacidade.",
-    "A troca de abas ganhou transições suaves.",
-    "Ao fechar várias abas, veja a página desfocada ao fundo."
+    "No YouTube Shorts, o modo Esticar agora preenche a tela sem cortar a imagem."
   ],
-  "download": "https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.14/Kyzi-0.4.14.exe",
-  "sha256": "9d4822749e65ce2d36dcfb10cb0a183824436e5570c2f479a9db9597169947ca",
-  "tamanho": 21793792,
+  "download": "https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.15/Kyzi-0.4.15.exe",
+  "sha256": "b85f1bd2a5f8a4f31a2d5a2af32ff48fa7aba49d559ead6ce32ff7eb550e0b4a",
+  "tamanho": 21794816,
   "edicao": "kyzi-windows-x64",
-  "assinatura": "82b371832850ede66e4bdc8d066c3f2589547f15a3dfa0c9fc0c9b7fc4c6a21e1fd69e5f7e8e809d35ed3b8a82006439c0bc47d72807cda54e0c74dbf0394206"
+  "assinatura": "de1bbbf062c6476b2be14bc3712c7b35ccf386c5e4bfd449a982375f7a6b31ec73c4770b8a2687e2d5488b1cdfec2c73e83d32fb4b4defcd9524da46b6911d01"
 }
