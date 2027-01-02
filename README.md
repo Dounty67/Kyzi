@@ -4,43 +4,52 @@
 
 # Kyzi Browser — navegador para Windows e Android
 
-**No PC, abas sob demanda. No celular, pesquisa perto do teclado e player por gestos.**
-
-Kyzi is a web browser for Windows and Android. The Windows app uses Rust and Microsoft Edge WebView2. Android uses the system WebView. [English guide](#english-guide)
-
-### Organize suas abas. Continue seus vídeos de onde parou.
+Organize suas abas no PC e controle os vídeos por gestos no celular. [English guide](#english-guide)
 
 [![Instalar o Kyzi](https://img.shields.io/badge/Windows_x64-Instalador-39e6d0?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/Kyzi-Setup-0.4.16.exe)
 [![Baixar Kyzi para Android](https://img.shields.io/badge/Android-APK_ARM64-ac9bff?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk)
 [![Downloads de versões do Kyzi](https://img.shields.io/github/downloads/Dounty67/Kyzi/total?style=for-the-badge&label=Downloads&color=69e3c0&labelColor=182631)](https://github.com/Dounty67/Kyzi/releases)
 
-**Windows x64**　·　**Android 9+**　·　**13 idiomas**　·　Temas claro, escuro e AMOLED
-
-[Kyzi, navegador para Windows](https://dounty67.github.io/Kyzi/) · [Versão mais recente](https://github.com/Dounty67/Kyzi/releases/latest)
-
-[Baixar só o executável](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/Kyzi-0.4.16.exe)　·　[Extensões](EXTENSOES.md)　·　[Privacidade](PRIVACIDADE.md)　·　[Conferir SHA-256](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/SHA256SUMS.txt)
+[Site oficial](https://dounty67.github.io/Kyzi/)　·　[Android](#kyzi-para-android)　·　[Windows](#kyzi-para-windows)　·　[Versões](https://github.com/Dounty67/Kyzi/releases)
 
 </div>
 
 ## Kyzi para Android
 
-A **prévia 5** traz a página inicial animada e a barra de endereço perto do teclado. Digite **yt** para encontrar o YouTube. A seta completa o endereço e você decide quando abrir o site.
+[![Kyzi para Android com barra inferior, controles por gestos e bloqueio de anúncios. Telas reais do início e das configurações de vídeo.](midia/android.png)](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk)
 
-[**Baixar APK para Android ARM64**](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk)　·　[ARM de 32 bits](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi-arm32.apk)　·　[Conferir SHA-256](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/SHA256SUMS.txt)
+<div align="center">
 
-Requer **Android 9 ou superior**. Abra o APK no celular. Se você já usa uma prévia, toque em **Atualizar** para manter seus dados. A atualização do aplicativo é manual.
+[![Baixar o APK do Kyzi para Android](https://img.shields.io/badge/Baixar_APK-Android_ARM64-64ebcf?style=for-the-badge&logo=android&logoColor=64ebcf&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk)
+
+**Android 9 ou superior**　·　9,7 MiB　·　Beta
+
+[Versão para ARM de 32 bits](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi-arm32.apk)　·　[Conferir SHA-256](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/SHA256SUMS.txt)　·　[Privacidade](https://dounty67.github.io/Kyzi/privacidade-android.html)
+
+</div>
+
+**Para instalar**, baixe o APK acima e abra o arquivo no celular. Se já usa o Kyzi, escolha **Atualizar** para manter os dados. A atualização do Kyzi no celular é manual.
+
+<details>
+<summary><strong>Conheça a busca, o player e as configurações</strong></summary>
 
 <p align="center">
-  <img src="midia/android-inicio.png" width="29%" alt="Início do Kyzi no Android com a barra de abas inferior">
-  <img src="midia/android-busca.png" width="29%" alt="Sugestões de pesquisa ao digitar yt">
+  <img src="midia/android-inicio.png" width="29%" alt="Tela inicial com abas embaixo">
+  <img src="midia/android-busca.png" width="29%" alt="YouTube nas sugestões de pesquisa">
   <img src="midia/android-video.png" width="29%" alt="Configurações do vídeo e das legendas">
 </p>
 
-- **Vídeo** · Um toque mostra ou oculta as barras. Dois toques nas laterais pulam dez segundos. Deslize na vertical para mudar o brilho à esquerda e o volume à direita.
-- **Navegação e abas** · Escolha como restaurar a sessão e se deseja receber sugestões online do Google.
-- **Conta e dados** · Escolha o que guardar e exporte uma cópia local antes de desinstalar. [Privacidade e cópias no Google Drive](https://dounty67.github.io/Kyzi/privacidade-android.html)
+- **Busca** · Digite **yt** para encontrar o YouTube. Use a seta para completar o endereço sem abrir o site. As sugestões online do Google são opcionais.
+- **Player** · Um toque mostra os controles e dois toques nas laterais pulam dez segundos. Deslize à esquerda para ajustar o brilho e à direita para mudar o volume.
+- **Vídeo e legendas** · Escolha entre Original, Esticar, 4:3 e 16:9. Use a Legenda PT Instant em vídeos compatíveis.
+- **Navegação e abas** · Escolha entre perguntar, restaurar sempre ou nunca restaurar as abas ao abrir o Kyzi.
+- **Conta e dados** · Escolha o que guardar e exporte uma cópia antes de desinstalar.
+
+</details>
 
 ## Kyzi para Windows
+
+[**Instalar para Windows x64**](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/Kyzi-Setup-0.4.16.exe)　·　[Executável avulso](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/Kyzi-0.4.16.exe)　·　[Extensões](EXTENSOES.md)　·　[Privacidade](PRIVACIDADE.md)　·　[SHA-256](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/SHA256SUMS.txt)
 
 <img src="midia/nova-aba.png" width="100%" alt="Nova aba do Kyzi com o fundo Crepúsculo, atalhos e o botão Personalizar">
 
@@ -114,6 +123,8 @@ O Kyzi usa o [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/m
 </details>
 
 ## English guide
+
+Kyzi is a web browser for Windows and Android. The Windows app uses Rust and Microsoft Edge WebView2. Android uses the system WebView.
 
 **Android 9 or later** · [Download the ARM64 APK](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk) or [the 32-bit ARM version](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi-arm32.apk). Install over your previous preview to keep your data.
 
