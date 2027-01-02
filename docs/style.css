@@ -154,3 +154,13 @@ article p { margin-top: 0.55rem; }
   .wrap { width: calc(100% - 2rem); }
   .header nav { gap: 0.6rem 1rem; }
 }
+
+.button.mobile { background:#b9aaff; color:#171227; border-color:transparent }
+.button.mobile:hover { color:#171227; background:#cebeff }
+.phone { display:grid;grid-template-columns: .9fr 1fr;align-items:center;gap:clamp(2rem,5vw,5rem);padding:clamp(1.1rem,4vw,3rem);margin-bottom:4rem;background:linear-gradient(140deg,#2e264a,#191726);border:1px solid var(--line);border-radius:1.5rem }
+.phone strong {display:block;letter-spacing:.13em;font-size:.8rem;color:var(--accent);margin-bottom:1rem}
+.phone p {margin-top:1rem}
+.screens {display:flex;justify-content:center;gap:4%}
+.screens img {width:46%;height:auto;align-self:start;box-shadow:0 14px 28px #07041b77;border-radius:1.25rem;border:3px solid #49445c}
+.screens img+img {margin-top:2rem}
+@media(max-width:48rem){.phone{grid-template-columns:1fr}.screens{order:2;max-width:25rem;margin:auto}.phone .actions{gap:.6rem}}

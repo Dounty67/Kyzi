@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kyzi Browser — navegador leve para Windows</title>
-  <meta name="description" content="Baixe o Kyzi, navegador leve para Windows x64 com abas carregadas sob demanda, interface em Rust e retomada de vídeos em sites compatíveis.">
+  <title>Kyzi Browser — navegador para Windows e Android</title>
+  <meta name="description" content="Baixe o Kyzi para Windows x64 ou Android 9+. Organize suas abas, retome vídeos e personalize a navegação no PC ou no celular.">
   <link rel="canonical" href="https://dounty67.github.io/Kyzi/">
   <link rel="alternate" hreflang="pt-BR" href="https://dounty67.github.io/Kyzi/">
   <link rel="alternate" hreflang="en" href="https://dounty67.github.io/Kyzi/en/">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Kyzi Browser — Navegador para Windows">
-  <meta property="og:description" content="Abas inteligentes e histórico para retomar seus vídeos em sites compatíveis.">
+  <meta property="og:description" content="Baixe o Kyzi para Windows x64 ou Android 9+. Organize suas abas, retome vídeos e personalize a navegação no PC ou no celular.">
   <meta property="og:url" content="https://dounty67.github.io/Kyzi/">
   <meta property="og:image" content="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/historico-videos.png">
   <meta property="og:image:alt" content="Histórico de vídeos do navegador Kyzi">
@@ -24,9 +24,9 @@
       "@type": "SoftwareApplication",
       "name": "Kyzi Browser",
       "alternateName": "Kyzi",
-      "description": "Navegador para Windows com interface em Rust, WebView2, abas inteligentes e histórico de vídeos.",
+      "description": "Baixe o Kyzi para Windows x64 ou Android 9+. Organize suas abas, retome vídeos e personalize a navegação no PC ou no celular.",
       "applicationCategory": "BrowserApplication",
-      "operatingSystem": "Windows x64",
+      "operatingSystem": ["Windows x64", "Android 9+"],
       "url": "https://dounty67.github.io/Kyzi/",
       "sameAs": "https://github.com/Dounty67/Kyzi",
       "inLanguage": "pt-BR",
@@ -49,18 +49,36 @@
   <main class="wrap">
     <section class="hero" aria-labelledby="titulo">
       <div>
-        <h1 id="titulo">Kyzi, navegador para Windows</h1>
-        <p>O Kyzi usa uma interface em Rust e o motor Chromium via Microsoft Edge WebView2. Ele carrega abas sob demanda para poupar memória e retoma vídeos do ponto salvo em sites compatíveis.</p>
+        <h1 id="titulo">Kyzi para Windows e Android</h1>
+        <p>No Windows, o Kyzi usa uma interface em Rust e o motor Chromium via Microsoft Edge WebView2. Ele carrega abas sob demanda para poupar memória e retoma vídeos do ponto salvo em sites compatíveis.</p>
         <div class="actions">
           <a class="button primary" href="https://github.com/Dounty67/Kyzi/releases/latest">Baixar para Windows</a>
+          <a class="button mobile" href="https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk">Baixar APK Android</a>
           <a class="button" href="https://github.com/Dounty67/Kyzi">Ver no GitHub</a>
         </div>
-        <span class="requirements">Windows x64 · Beta · Gratuito para uso pessoal e interno</span>
-        <p class="requirements"><strong>Kyzi para Android</strong> também existe em prévia privada, com barra inferior, tradução e player por gestos. Você pode salvar favoritos e outros dados escolhidos na pasta privada do Kyzi no Google Drive para recuperá-los depois. <a href="privacidade-android.html">Privacidade no Android</a>. Os downloads desta página são para Windows.</p>
+        <span class="requirements">Windows x64 · Android 9+ · Beta · Gratuito para uso pessoal e interno</span>
       </div>
       <figure>
         <img src="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/historico-videos.png" width="1513" height="988" alt="Tela do Kyzi com uma busca por título e o ponto salvo de um vídeo">
       </figure>
+    </section>
+
+    <section class="phone" id="android">
+      <div class="screens">
+        <img src="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/android-inicio.png" width="864" height="1872" alt="Kyzi · Android">
+        <img src="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/android-busca.png" width="864" height="1872" alt="Kyzi · Busca">
+      </div>
+      <div>
+        <strong>ANDROID 9+ · PRÉVIA 5</strong>
+        <h2>Leve o Kyzi no bolso</h2>
+        <p>Digite yt para encontrar o YouTube na barra inferior. No player, deslize à esquerda para o brilho ou à direita para o som. Dê dois toques para pular dez segundos.</p>
+        <p>Escolha quais dados salvar na pasta privada do Kyzi no Google Drive e recupere uma cópia ao reinstalar. Também dá para exportar um arquivo sem conta.</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk">Baixar APK · ARM64</a>
+          <a class="button" href="https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi-arm32.apk">ARM 32 bits</a>
+        </div>
+        <p class="requirements"><a href="privacidade-android.html">Privacidade no Android</a> · <a href="https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/SHA256SUMS.txt">SHA-256</a></p>
+      </div>
     </section>
 
     <section class="features" id="recursos" aria-labelledby="titulo-recursos">

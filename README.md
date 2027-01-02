@@ -2,18 +2,19 @@
 
 <img src="midia/kyzi.png" width="132" alt="Gatinho do Kyzi na lua turquesa">
 
-# Kyzi Browser — navegador para Windows
+# Kyzi Browser — navegador para Windows e Android
 
-**Navegador para Windows x64 com interface em Rust e motor Chromium via Microsoft Edge WebView2.**
+**No PC, abas sob demanda. No celular, pesquisa perto do teclado e player por gestos.**
 
-Kyzi is a Windows web browser with a Rust interface, adaptive tab management and video resume on supported sites. [English guide](#english-guide)
+Kyzi is a web browser for Windows and Android. The Windows app uses Rust and Microsoft Edge WebView2. Android uses the system WebView. [English guide](#english-guide)
 
 ### Organize suas abas. Continue seus vídeos de onde parou.
 
-[![Instalar o Kyzi](https://img.shields.io/badge/Instalar_Kyzi-23%2C6_MiB-39e6d0?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/Kyzi-Setup-0.4.16.exe)
+[![Instalar o Kyzi](https://img.shields.io/badge/Windows_x64-Instalador-39e6d0?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/Kyzi-Setup-0.4.16.exe)
+[![Baixar Kyzi para Android](https://img.shields.io/badge/Android-APK_ARM64-ac9bff?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk)
 [![Downloads de versões do Kyzi](https://img.shields.io/github/downloads/Dounty67/Kyzi/total?style=for-the-badge&label=Downloads&color=69e3c0&labelColor=182631)](https://github.com/Dounty67/Kyzi/releases)
 
-**Windows x64**　·　Interface em **Rust**　·　**13 idiomas**　·　Temas claro, escuro e AMOLED
+**Windows x64**　·　**Android 9+**　·　**13 idiomas**　·　Temas claro, escuro e AMOLED
 
 [Kyzi, navegador para Windows](https://dounty67.github.io/Kyzi/) · [Versão mais recente](https://github.com/Dounty67/Kyzi/releases/latest)
 
@@ -21,13 +22,25 @@ Kyzi is a Windows web browser with a Rust interface, adaptive tab management and
 
 </div>
 
-## Novidades do Kyzi 0.4.16
+## Kyzi para Android
 
-- O Kyzi avisa quando há uma atualização do motor pronta para usar. Você escolhe quando reiniciar.
-- A interface agora está disponível em 13 idiomas. Com o TWP, você pode traduzir páginas no próprio computador.
-- Acompanhe downloads e confira avisos sem sair da página.
-- Personalize a nova aba e organize as abas no topo, à esquerda ou à direita.
-- Importe extensões em ZIP ou CRX3 e revise as permissões antes de instalar.
+A **prévia 5** traz a página inicial animada e a barra de endereço perto do teclado. Digite **yt** para encontrar o YouTube. A seta completa o endereço e você decide quando abrir o site.
+
+[**Baixar APK para Android ARM64**](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk)　·　[ARM de 32 bits](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi-arm32.apk)　·　[Conferir SHA-256](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/SHA256SUMS.txt)
+
+Requer **Android 9 ou superior**. Abra o APK no celular. Se você já usa uma prévia, toque em **Atualizar** para manter seus dados. A atualização do aplicativo é manual.
+
+<p align="center">
+  <img src="midia/android-inicio.png" width="29%" alt="Início do Kyzi no Android com a barra de abas inferior">
+  <img src="midia/android-busca.png" width="29%" alt="Sugestões de pesquisa ao digitar yt">
+  <img src="midia/android-video.png" width="29%" alt="Configurações do vídeo e das legendas">
+</p>
+
+- **Vídeo** · Um toque mostra ou oculta as barras. Dois toques nas laterais pulam dez segundos. Deslize na vertical para mudar o brilho à esquerda e o volume à direita.
+- **Navegação e abas** · Escolha como restaurar a sessão e se deseja receber sugestões online do Google.
+- **Conta e dados** · Escolha o que guardar e exporte uma cópia local antes de desinstalar. [Privacidade e cópias no Google Drive](https://dounty67.github.io/Kyzi/privacidade-android.html)
+
+## Kyzi para Windows
 
 <img src="midia/nova-aba.png" width="100%" alt="Nova aba do Kyzi com o fundo Crepúsculo, atalhos e o botão Personalizar">
 
@@ -62,7 +75,7 @@ Quando você abre o Kyzi de novo, ele pergunta se quer recuperar a sessão. Ao r
 
 ## Um player para os sites que você usa
 
-Em **Configurações → Vídeo e legendas**, ative o player. Nos vídeos compatíveis, o botão azul abre a tela cheia. Ajuste a velocidade, carregue uma legenda ou estique a imagem sem cortar as bordas. **Voltar ao site** devolve o vídeo à página.
+Em **Configurações → Vídeo e legendas**, ative o player. Em vídeos compatíveis, pressione **Ctrl+Shift+U**. Com o player aberto, pressione **F** para alternar a tela cheia. Ajuste a velocidade, carregue uma legenda ou estique a imagem sem cortar as bordas. **Voltar ao site** devolve o vídeo à página.
 
 <div align="center">
 <img src="midia/player.gif" width="92%" alt="Demonstração do player com velocidade, faixa de legendas e salto de dez segundos">
@@ -101,6 +114,8 @@ O Kyzi usa o [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/m
 </details>
 
 ## English guide
+
+**Android 9 or later** · [Download the ARM64 APK](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk) or [the 32-bit ARM version](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi-arm32.apk). Install over your previous preview to keep your data.
 
 Kyzi uses Microsoft Edge WebView2 (Chromium) to display websites. This is the official distribution repository for the Windows x64 beta. Personal and internal use is free under the [proprietary license](LICENSE).
 
