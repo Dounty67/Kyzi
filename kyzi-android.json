@@ -1,0 +1,21 @@
+{
+  "versionCode": 6,
+  "versionName": "0.4.17",
+  "notes": [
+    "O Kyzi avisa quando uma versão nova está disponível.",
+    "Confira as novidades e escolha quando baixar.",
+    "Em Sobre o Kyzi, você pode verificar agora ou desligar os avisos automáticos."
+  ],
+  "apks": {
+    "arm64-v8a": {
+      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.17/Kyzi.apk",
+      "sha256": "2f72bd031c77822a48d454fc9e153773f33336e8ed2d0f29e8a9d4351262a055",
+      "size": 10202184
+    },
+    "armeabi-v7a": {
+      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.17/Kyzi-arm32.apk",
+      "sha256": "0a5381df0cabe08f37737c78d9dca13183c46820abbdcbab01a5451763360b20",
+      "size": 9329740
+    }
+  }
+}

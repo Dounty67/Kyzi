@@ -11,12 +11,12 @@
   <link rel="alternate" hreflang="x-default" href="https://dounty67.github.io/Kyzi/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Kyzi Browser — Navegador para Windows">
+  <meta property="og:title" content="Kyzi Browser — navegador para Windows e Android">
   <meta property="og:description" content="Baixe o Kyzi para Windows x64 ou Android 9+. Organize suas abas, retome vídeos e personalize a navegação no PC ou no celular.">
   <meta property="og:url" content="https://dounty67.github.io/Kyzi/">
-  <meta property="og:image" content="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/historico-videos.png">
-  <meta property="og:image:alt" content="Histórico de vídeos do navegador Kyzi">
-  <link rel="icon" href="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/kyzi.png" type="image/png">
+  <meta property="og:image" content="https://dounty67.github.io/Kyzi/media/share.png">
+  <meta property="og:image:alt" content="Kyzi Browser · Windows + Android">
+  <link rel="icon" href="media/kyzi.png" type="image/png">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
     {
@@ -33,75 +33,93 @@
       "isAccessibleForFree": true
     }
   </script>
+  <meta name="theme-color" content="#090a15">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
+<body id="top">
   <header class="wrap header">
-    <a class="brand" href="./">
-      <img src="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/kyzi.png" width="36" height="36" alt="">
-      Kyzi Browser
-    </a>
-    <nav aria-label="Navegação">
+    <a class="brand" href="#top"><img src="media/kyzi.png" width="46" height="46" alt="">Kyzi</a>
+    <nav class="nav" aria-label="Navegação">
       <a href="#recursos">Recursos</a>
-      <a href="en/" lang="en" hreflang="en">English</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#faq">Dúvidas</a>
     </nav>
+    <div class="links">
+      <a href="en/" hreflang="en" lang="en"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>EN</a>
+      <a href="https://github.com/Dounty67/Kyzi" class="github"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .9a11.3 11.3 0 0 0-3.6 22c.6.1.8-.2.8-.5v-2.1c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1.1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.2-5.2-5.6 0-1.2.5-2.3 1.2-3.1-.1-.3-.5-1.5.2-3.1 0 0 .9-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.1-1.2 3.1-1.2.7 1.6.3 2.8.2 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.6 5.3-5.2 5.6.4.4.8 1.1.8 2.2v3c0 .3.2.6.8.5A11.3 11.3 0 0 0 12 .9"/></svg>GitHub<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
   </header>
-
-  <main class="wrap">
-    <section class="hero" aria-labelledby="titulo">
-      <div>
-        <h1 id="titulo">Kyzi para Windows e Android</h1>
-        <p>No PC, o Kyzi carrega as abas conforme você precisa e retoma vídeos do ponto salvo em sites compatíveis. No Android, pesquise na barra inferior e ajuste o brilho e o volume com gestos no vídeo.</p>
-        <div class="actions">
-          <a class="button primary" href="https://github.com/Dounty67/Kyzi/releases/latest">Baixar para Windows</a>
-          <a class="button mobile" href="https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk">Baixar APK Android</a>
-          <a class="button" href="https://github.com/Dounty67/Kyzi">Ver no GitHub</a>
+  <main>
+    <div class="sky">
+      <section class="hero wrap">
+        <div class="copy">
+          <a class="version" href="#downloads"><i></i>Kyzi Browser <span>0.4.17</span></a>
+          <h1>Navegue no<br><em>seu ritmo.</em></h1>
+          <p>Organize suas abas, retome vídeos e personalize seu navegador no Windows e no Android.</p>
+          <div class="actions"><a class="button windows" href="https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.17/Kyzi-Setup-0.4.17.exe"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M2 4.5l8.4-1.2v8H2zm9.6-1.4L22 1.6v9.7H11.6zM2 12.5h8.4v8.1L2 19.4zm9.6 0H22v9.8l-10.4-1.5z"/></svg>Baixar para Windows</a><a class="button android" href="https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.17/Kyzi.apk"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8 4 4m14 4 2-4"/><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0H1zm6-3.7a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2zm10 0a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2z"/></svg>Baixar para Android</a></div>
+          <div class="meta">Gratuito <b>·</b> Windows x64 <b>·</b> Android 9+</div>
         </div>
-        <span class="requirements">Windows x64 · Android 9+ · Beta · Gratuito para uso pessoal e interno</span>
-      </div>
-      <figure>
-        <img src="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/historico-videos.png" width="1513" height="988" alt="Tela do Kyzi com uma busca por título e o ponto salvo de um vídeo">
-      </figure>
-    </section>
-
-    <section class="phone" id="android">
-      <div class="screens">
-        <img src="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/android-inicio.png" width="864" height="1872" alt="Kyzi · Android">
-        <img src="https://raw.githubusercontent.com/Dounty67/Kyzi/main/midia/android-video.png" width="864" height="1872" alt="Kyzi · Vídeo e legendas">
-      </div>
-      <div>
-        <strong>ANDROID 9+ · BETA</strong>
-        <h2>Kyzi para Android</h2>
-        <p>No player, deslize à esquerda para o brilho ou à direita para o som. Dê dois toques para pular dez segundos.</p>
-        <p>Baixe o APK para ARM64 e abra o arquivo no celular. Se já usa o Kyzi, toque em Atualizar para manter seus dados. Em Conta e dados, exporte uma cópia local antes de desinstalar. O backup no Google Drive ainda está restrito a contas de teste.</p>
-        <div class="actions">
-          <a class="button primary" href="https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk">Baixar APK · 9,7 MiB</a>
-          <a class="button" href="https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi-arm32.apk">ARM 32 bits</a>
+        <div class="art">
+          <div class="orbit" aria-hidden="true"></div>
+          <div class="desktop"><img width="1513" height="988" src="media/nova-aba.webp" alt="Nova aba do Kyzi no Windows com o tema Crepúsculo" loading="eager"></div>
+          <div class="handset"><img width="864" height="1872" src="media/android-inicio.webp" alt="Página inicial do Kyzi para Android" loading="eager"></div>
+          <i class="star s1"></i><i class="star s2"></i><i class="star s3"></i>
         </div>
-        <p class="requirements"><a href="privacidade-android.html">Privacidade no Android</a> · <a href="https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/SHA256SUMS.txt">SHA-256</a></p>
+      </section>
+    </div>
+    <section class="wrap segment" id="recursos">
+      <div class="label">Recursos</div>
+      <h2>Por dentro do Kyzi</h2>
+      <div class="tour">
+        <details name="tour" open>
+          <summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="16" height="14" rx="3"/><path d="M7 3h12a3 3 0 0 1 3 3v10M3 12h14"/></svg>Abas sob demanda</summary>
+          <p>No Windows, o Kyzi carrega a aba selecionada primeiro e ajusta quantas ficam ativas de acordo com a memória disponível.</p>
+          <a href="media/memoria.webp" class="preview tabs" aria-label="Ampliar · Configurações de abas no Windows"><img width="1513" height="988" src="media/memoria.webp" alt="Configurações de abas no Windows" loading="lazy"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></a>
+        </details>
+        <details name="tour" >
+          <summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 9 5 3-5 3z"/></svg>Histórico de vídeos</summary>
+          <p>Busque pelo título ou pelo site e retome o vídeo de onde parou. No PC, pressione Ctrl + Shift + U para abrir o player em sites compatíveis.</p>
+          <a href="media/historico-videos.webp" class="preview video" aria-label="Ampliar · Pesquisa no histórico de vídeos"><img width="1513" height="988" src="media/historico-videos.webp" alt="Pesquisa no histórico de vídeos" loading="lazy"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></a>
+        </details>
+        <details name="tour" >
+          <summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Gestos no Android</summary>
+          <p>Deslize à esquerda para ajustar o brilho ou à direita para o volume. Toque duas vezes em uma das laterais para avançar ou voltar dez segundos.</p>
+          <a href="media/android-video.webp" class="preview phone" aria-label="Ampliar · Formato do vídeo e legendas no Android"><img width="864" height="1872" src="media/android-video.webp" alt="Formato do vídeo e legendas no Android" loading="lazy"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></a>
+        </details>
       </div>
     </section>
-
-    <section class="features" id="recursos" aria-labelledby="titulo-recursos">
-      <h2 id="titulo-recursos">Abas, sessões e vídeos</h2>
-      <div class="feature-grid">
-        <article>
-          <h3>Abas inteligentes</h3>
-          <p>O Kyzi ajusta o grupo de abas ativas conforme a memória disponível. Reprodução e downloads detectados podem manter outras abas ativas.</p>
+    <section id="downloads" class="wrap segment">
+      <div class="label">Downloads</div>
+      <h2>Escolha seu dispositivo</h2>
+      <div class="platforms">
+        <article id="windows">
+          <h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M2 4.5l8.4-1.2v8H2zm9.6-1.4L22 1.6v9.7H11.6zM2 12.5h8.4v8.1L2 19.4zm9.6 0H22v9.8l-10.4-1.5z"/></svg>Windows</h3>
+          <small>Windows x64 · 0.4.17 · Beta</small>
+          <p>Use o instalador para configurar o Kyzi no PC. Se preferir, baixe o executável avulso.</p>
+          <a class="button windows" href="https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.17/Kyzi-Setup-0.4.17.exe"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M2 4.5l8.4-1.2v8H2zm9.6-1.4L22 1.6v9.7H11.6zM2 12.5h8.4v8.1L2 19.4zm9.6 0H22v9.8l-10.4-1.5z"/></svg>Baixar para Windows</a>
+          <div class="more"><a href="https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.17/Kyzi-0.4.17.exe">Executável avulso</a><a href="https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.17/SHA256SUMS.txt">SHA-256</a></div>
         </article>
-        <article>
-          <h3>Restauração de sessão</h3>
-          <p>Ao reabrir uma sessão, o Kyzi carrega primeiro a aba selecionada. As demais carregam quando você as abre.</p>
+        <article id="android">
+          <h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8 4 4m14 4 2-4"/><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0H1zm6-3.7a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2zm10 0a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2z"/></svg>Android</h3>
+          <small>Android 9+ · ARM64 · 0.4.17 · Beta</small>
+          <p>Abra o APK no celular. Se já usa o Kyzi, escolha Atualizar para manter seus dados.</p>
+          <a class="button android" href="https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.17/Kyzi.apk"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8 4 4m14 4 2-4"/><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0H1zm6-3.7a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2zm10 0a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2z"/></svg>Baixar APK</a>
+          <div class="more"><a href="https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.17/Kyzi-arm32.apk">APK para ARM de 32 bits</a><a href="https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.17/SHA256SUMS.txt">SHA-256</a></div>
         </article>
-        <article>
-          <h3>Histórico de vídeos</h3>
-          <p>Busque pelo título ou pelo site e retome vídeos reconhecidos. Em páginas compatíveis, o player também aceita legendas locais.</p>
-        </article>
+      </div>
+    </section>
+    <section id="faq" class="wrap segment questions">
+      <div><div class="label">Ajuda</div><h2>Dúvidas frequentes</h2></div>
+      <div>
+        <details><summary>O Kyzi é gratuito?</summary><p>Sim. O uso pessoal ou interno é gratuito no PC e no celular.</p></details>
+        <details><summary>Como recebo atualizações?</summary><p>Com a busca automática ativada, o Kyzi avisa quando uma versão nova está disponível. No Android, instale a versão 0.4.17 ou posterior para receber os avisos. Você decide quando baixar e confirma a instalação no sistema.</p></details>
+        <details><summary>Qual APK devo baixar?</summary><p>Na maioria dos celulares atuais, use o APK principal, para ARM64. A versão ARM de 32 bits é para aparelhos com sistema de 32 bits. Ambas exigem Android 9 ou mais recente.</p></details>
+        <details><summary>Preciso de uma conta Google?</summary><p>Você pode navegar sem conta. No Android, abra Configurações → Conta e dados para exportar uma cópia local antes de desinstalar. O backup opcional no Google Drive requer autorização da conta.</p></details>
       </div>
     </section>
   </main>
-
   <footer class="wrap footer">
-    <span>Kyzi Browser · Dounty67</span>
+    <a class="brand" href="https://github.com/Dounty67"><img src="media/kyzi.png" width="36" height="36" alt="">Kyzi <small>por Dounty67</small></a>
     <nav aria-label="Informações do projeto">
       <a href="https://github.com/Dounty67/Kyzi/releases">Versões</a>
       <a href="https://github.com/Dounty67/Kyzi/blob/main/PRIVACIDADE.md">Privacidade no Windows</a>
@@ -110,5 +128,6 @@
       <a href="https://github.com/Dounty67/Kyzi/blob/main/LICENSE">Licença</a>
     </nav>
   </footer>
+  <script src="tour.js" defer></script>
 </body>
 </html>
