@@ -1,21 +1,25 @@
 {
-  "versionCode": 8,
-  "versionName": "0.4.19",
+  "versionCode": 9,
+  "versionName": "0.4.20",
   "notes": [
-    "O botão de girar fica no canto inferior direito. Um toque mostra ou esconde as barras mesmo depois de girar.",
-    "Os controles do site voltam ao sair do player do Kyzi.",
-    "A Legenda PT Instant reconhece faixas de texto em mais vídeos incorporados."
+    "Veja suas abas em miniaturas e encontre páginas abertas ou do histórico pela busca.",
+    "Ative sugestões do Google com fotos e descrições na barra de pesquisa.",
+    "Em Senhas e pagamentos, escolha o serviço de preenchimento do Android e acesse suas senhas e cartões no Google.",
+    "Feche a barra de tradução sem desfazer o texto traduzido. Você também pode ocultá-la em todas as abas.",
+    "Arraste sobre o vídeo para avançar ou voltar. Ao soltar, a reprodução continua do ponto escolhido.",
+    "A tela Downloads avisa quando o arquivo está pronto e permite abri-lo com um toque.",
+    "Legendas mais legíveis no YouTube e busca por série e episódio em vídeos incorporados."
   ],
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.19/Kyzi.apk",
-      "sha256": "601f529e0911bdbe1aa825294ffa80838d6f4cba66295836c904f252c59b29f7",
-      "size": 10214613
+      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.20/Kyzi.apk",
+      "sha256": "22d850a399a52c2b60bfc51c6cfa2c34f47d01f3a710c2ffb07227dc85f1d819",
+      "size": 10267861
     },
     "armeabi-v7a": {
-      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.19/Kyzi-arm32.apk",
-      "sha256": "2d9d84b3104fe8cc4e940186a532e44e1a6e113f3c32f19d1bbfb113fb587aba",
-      "size": 9342169
+      "url": "https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.20/Kyzi-arm32.apk",
+      "sha256": "24045236b162a878856cbdabbc28198d78b7b9f7cf85978896a888668d8b5581",
+      "size": 9391321
     }
   }
 }
