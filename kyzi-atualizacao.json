@@ -1,13 +1,17 @@
 {
-  "versao": "0.4.15",
-  "titulo": "Kyzi 0.4.15",
-  "data": "01/01/2027",
+  "versao": "0.4.16",
+  "titulo": "Kyzi 0.4.16",
+  "data": "02/01/2027",
   "novidades": [
-    "No YouTube Shorts, o modo Esticar agora preenche a tela sem cortar a imagem."
+    "O Kyzi avisa quando você pode reiniciar para usar o motor atualizado.",
+    "Escolha entre 13 idiomas e traduza páginas no computador com o TWP.",
+    "Acompanhe downloads e confira os avisos sem sair do site.",
+    "Personalize a nova aba e coloque as abas à esquerda ou à direita.",
+    "Importe extensões em ZIP ou CRX3 e confira as permissões antes de instalar."
   ],
-  "download": "https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.15/Kyzi-0.4.15.exe",
-  "sha256": "b85f1bd2a5f8a4f31a2d5a2af32ff48fa7aba49d559ead6ce32ff7eb550e0b4a",
-  "tamanho": 21794816,
+  "download": "https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/Kyzi-0.4.16.exe",
+  "sha256": "6051b641cea88042f89c157ade42314ac3858bf8a01f2b3db40cb8bb4d02e92e",
+  "tamanho": 24996864,
   "edicao": "kyzi-windows-x64",
-  "assinatura": "de1bbbf062c6476b2be14bc3712c7b35ccf386c5e4bfd449a982375f7a6b31ec73c4770b8a2687e2d5488b1cdfec2c73e83d32fb4b4defcd9524da46b6911d01"
+  "assinatura": "0359d26cd9c23b4e596a9a9cab02bd872244327364a70740bfef599b812ad89a77770aa0c4d511df712134551851d8a84e990bdde5b1fe1c0fe46b4f1cf7b100"
 }

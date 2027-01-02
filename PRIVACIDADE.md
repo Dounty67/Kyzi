@@ -17,9 +17,9 @@ O Kyzi usa o Microsoft Edge WebView2 para abrir sites. As páginas, extensões e
 | --- | --- |
 | Pesquisa | A busca vai ao serviço escolhido. O padrão é Google. Você pode escolher Bing ou DuckDuckGo. |
 | Ícones de favoritos | O Kyzi pode solicitar o ícone diretamente ao domínio HTTPS do site. |
-| Tradução | Ao ativar o TWP, o texto das páginas traduzidas vai ao provedor escolhido, inclusive com regras automáticas. Confira as regras antes de abrir dados sensíveis. |
+| Tradução | No modo online, o TWP envia o texto ao provedor escolhido, inclusive com regras automáticas. Com **Traduzir no dispositivo**, o Bergamot processa as páginas no computador. O download de modelos informa ao servidor de distribuição da Mozilla os arquivos solicitados e seu endereço IP. Os modelos ficam no perfil. Confira as regras e recarregue as páginas abertas depois de mudar o modo. |
 | Extensões | Cada extensão tem permissões próprias. Confira a origem e os sites permitidos antes de instalar. [Ver compatibilidade](EXTENSOES.md). |
-| Atualizações | O navegador consulta o manifesto de versão no GitHub. Em **Configurações → Atualizações**, você pode escolher a verificação manual. A instalação depende da sua escolha. |
+| Atualizações | O Kyzi consulta o GitHub para saber se há uma nova versão. Em **Configurações → Atualizações**, você pode escolher a verificação manual. A Microsoft mantém o WebView2 atualizado separadamente. Quando o motor instalado muda, o Kyzi usa um aviso local para oferecer o reinício. |
 | Sincronização opcional | A conexão com o GitHub usa o Git Credential Manager do Git para Windows. A criação do repositório privado exige confirmação. |
 
 ## Sincronização e recuperação
