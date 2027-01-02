@@ -1,17 +1,14 @@
 {
-  "versao": "0.4.16",
-  "titulo": "Kyzi 0.4.16",
+  "versao": "0.4.17",
+  "titulo": "Kyzi 0.4.17",
   "data": "02/01/2027",
   "novidades": [
-    "O Kyzi avisa quando você pode reiniciar para usar o motor atualizado.",
-    "Escolha entre 13 idiomas e traduza páginas no computador com o TWP.",
-    "Acompanhe downloads e confira os avisos sem sair do site.",
-    "Personalize a nova aba e coloque as abas à esquerda ou à direita.",
-    "Importe extensões em ZIP ou CRX3 e confira as permissões antes de instalar."
+    "O botão flutuante saiu dos vídeos e das miniaturas.",
+    "Use o botão de vídeo na barra superior ou Ctrl+Shift+U. Esc volta ao site."
   ],
-  "download": "https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/Kyzi-0.4.16.exe",
-  "sha256": "6051b641cea88042f89c157ade42314ac3858bf8a01f2b3db40cb8bb4d02e92e",
-  "tamanho": 24996864,
+  "download": "https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.17/Kyzi-0.4.17.exe",
+  "sha256": "07de499ac7de5dcbb583f77059df56d10cee16bb8c6515716144d4e4b3e3eafa",
+  "tamanho": 25003520,
   "edicao": "kyzi-windows-x64",
-  "assinatura": "0359d26cd9c23b4e596a9a9cab02bd872244327364a70740bfef599b812ad89a77770aa0c4d511df712134551851d8a84e990bdde5b1fe1c0fe46b4f1cf7b100"
+  "assinatura": "51d5f9c65b688d530e40d455786553ed973250f9bd7bde8beaedf03378ddd0d5228f789cf0c79e301b804f4da276670e88e17624c35091d3dafe928039108607"
 }

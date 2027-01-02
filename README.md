@@ -6,7 +6,7 @@
 
 Organize suas abas no PC e controle os vídeos por gestos no celular. [English guide](#english-guide)
 
-[![Instalar o Kyzi](https://img.shields.io/badge/Windows_x64-Instalador-39e6d0?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/Kyzi-Setup-0.4.16.exe)
+[![Instalar o Kyzi](https://img.shields.io/badge/Windows_x64-Instalador-39e6d0?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.17/Kyzi-Setup-0.4.17.exe)
 [![Baixar Kyzi para Android](https://img.shields.io/badge/Android-APK_ARM64-ac9bff?style=for-the-badge&labelColor=26213d)](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk)
 [![Downloads de versões do Kyzi](https://img.shields.io/github/downloads/Dounty67/Kyzi/total?style=for-the-badge&label=Downloads&color=69e3c0&labelColor=182631)](https://github.com/Dounty67/Kyzi/releases)
 
@@ -49,7 +49,9 @@ Organize suas abas no PC e controle os vídeos por gestos no celular. [English g
 
 ## Kyzi para Windows
 
-[**Instalar para Windows x64**](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/Kyzi-Setup-0.4.16.exe)　·　[Executável avulso](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/Kyzi-0.4.16.exe)　·　[Extensões](EXTENSOES.md)　·　[Privacidade](PRIVACIDADE.md)　·　[SHA-256](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/SHA256SUMS.txt)
+**Novidade da versão 0.4.17** · Os vídeos e as miniaturas ficam livres do botão flutuante. Para abrir o player em um site compatível, clique na câmera da barra superior ou pressione **Ctrl+Shift+U**.
+
+[**Instalar para Windows x64**](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.17/Kyzi-Setup-0.4.17.exe)　·　[Executável avulso](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.17/Kyzi-0.4.17.exe)　·　[Extensões](EXTENSOES.md)　·　[Privacidade](PRIVACIDADE.md)　·　[SHA-256](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.17/SHA256SUMS.txt)
 
 <img src="midia/nova-aba.png" width="100%" alt="Nova aba do Kyzi com o fundo Crepúsculo, atalhos e o botão Personalizar">
 
@@ -84,7 +86,7 @@ Quando você abre o Kyzi de novo, ele pergunta se quer recuperar a sessão. Ao r
 
 ## Um player para os sites que você usa
 
-Em **Configurações → Vídeo e legendas**, ative o player. Em vídeos compatíveis, pressione **Ctrl+Shift+U**. Com o player aberto, pressione **F** para alternar a tela cheia. Ajuste a velocidade, carregue uma legenda ou estique a imagem sem cortar as bordas. **Voltar ao site** devolve o vídeo à página.
+Em **Configurações → Vídeo e legendas**, ative o player. Em vídeos compatíveis, clique no botão de vídeo da barra superior ou pressione **Ctrl+Shift+U**. Com o player aberto, pressione **F** para alternar a tela cheia. Ajuste a velocidade, carregue uma legenda ou estique a imagem sem cortar as bordas. **Voltar ao site** devolve o vídeo à página.
 
 <div align="center">
 <img src="midia/player.gif" width="92%" alt="Demonstração do player com velocidade, faixa de legendas e salto de dez segundos">
@@ -112,7 +114,7 @@ A interface pode seguir o Windows ou usar português do Brasil, inglês, espanho
 O Kyzi usa o [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) para exibir sites. Caso o componente esteja ausente, instale a versão Evergreen x64 da Microsoft.
 
 1. Feche o Kyzi depois de salvar seu trabalho. Baixe o instalador na página de versões.
-2. Confira a origem e o [SHA-256](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.16/SHA256SUMS.txt) do arquivo. Os executáveis desta beta não têm certificado Authenticode. O Windows pode mostrar “Editor desconhecido”.
+2. Confira a origem e o [SHA-256](https://github.com/Dounty67/Kyzi/releases/download/kyzi-v0.4.17/SHA256SUMS.txt) do arquivo. Os executáveis desta beta não têm certificado Authenticode. O Windows pode mostrar “Editor desconhecido”.
 3. Escolha os atalhos e clique em **Instalar**. A instalação vale para o seu usuário do Windows. O executável avulso também grava o perfil no PC.
 4. Para remover a versão instalada, use **Configurações do Windows → Aplicativos → Aplicativos instalados → Kyzi → Desinstalar**.
 
@@ -126,9 +128,9 @@ O Kyzi usa o [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/m
 
 Kyzi is a web browser for Windows and Android. The Windows app uses Rust and Microsoft Edge WebView2. Android uses the system WebView.
 
-**Android 9 or later** · [Download the ARM64 APK](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk) or [the 32-bit ARM version](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi-arm32.apk). Install over your previous preview to keep your data.
+**Android 9 or later** · [Download the ARM64 APK](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi.apk) or [the 32-bit ARM version](https://github.com/Dounty67/Kyzi/releases/download/android-v0.4.16-preview.5/Kyzi-arm32.apk). Choose **Update** to keep your data if Kyzi is already installed.
 
-Kyzi uses Microsoft Edge WebView2 (Chromium) to display websites. This is the official distribution repository for the Windows x64 beta. Personal and internal use is free under the [proprietary license](LICENSE).
+Personal and internal use is free under the [proprietary license](LICENSE).
 
 - **[Download Kyzi for Windows](https://github.com/Dounty67/Kyzi/releases)** and compare the installer’s SHA-256 checksum with the file in the same release. Beta executables do not have an Authenticode signature. If needed, install the [WebView2 Evergreen x64 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 - **Memory management.** Lazy loading restores the selected tab first. Kyzi adjusts the active group to two through seven tabs per window based on available RAM. Playback, downloads and printing can keep additional tabs active. You can also suspend background tabs manually.
